@@ -49,10 +49,10 @@ async function probe(label, url) {
 async function libraryProbe() {
   console.log('\n--- Library probe (the exact path the bot uses) ---');
   try {
-    const pkg = require('kurumi-insta-chat-api/package.json');
-    const { IgApiClient } = require('kurumi-insta-chat-api/dist/index');
-    const Req = require('kurumi-insta-chat-api/dist/core/request.js');
-    console.log(`kurumi-insta-chat-api v${pkg.version} | syntheticAuthorization: ${typeof Req.prototype.syntheticAuthorization === 'function' ? 'YES' : 'NO (old library installed! run: npm install github:N1SA9EDITZ/kurumi-insta-chat-api)'}`);
+    const pkg = require('kurumi-ica/package.json');
+    const { IgApiClient } = require('kurumi-ica/dist/index');
+    const Req = require('kurumi-ica/dist/core/request.js');
+    console.log(`kurumi-ica v${pkg.version} | syntheticAuthorization: ${typeof Req.prototype.syntheticAuthorization === 'function' ? 'YES' : 'NO (old library installed! run: npm install kurumi-ica@latest)'}`);
     const { writeTempFile } = require('../bot/login/cookieSource.js');
     const { loadBrowserCookies, applyCookiesToClient } = require('../utils/cookieConverter.js');
     const ig = new IgApiClient();
