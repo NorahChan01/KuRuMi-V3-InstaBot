@@ -1,0 +1,11 @@
+services:
+  kurumi:
+    build: .
+    container_name: kurumi-bot
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data/db:/app/database/data      # users / threads
+      - ./data/session:/app/session       # saved Instagram session

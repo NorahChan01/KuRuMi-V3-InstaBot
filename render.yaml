@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: kurumi-bot
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: IG_COOKIES
+        sync: false
+      - key: DASHBOARD_PASSWORD
+        sync: false

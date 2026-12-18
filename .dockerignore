@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+.git
+.env
+cookie.json
+session/session.json
+database/data
+*.zip

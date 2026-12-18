@@ -1,0 +1,51 @@
+{
+  "botName": "KuRuMi",
+  "prefix": "-",
+  "adminNames": [
+    "NISAN EDITZ"
+  ],
+  "adminUIDs": [
+    "21490967725"
+  ],
+  "dmWork": true,
+  "adminOnly": false,
+  "cookieAuth": {
+    "enabled": true,
+    "cookiePath": "./cookie.json"
+  },
+  "credentials": {
+    "email": "",
+    "password": ""
+  },
+  "session": {
+    "autoSave": true,
+    "sessionPath": "./session"
+  },
+  "database": {
+    "type": "json",
+    "mongoURL": "",
+    "jsonPath": "./database/data"
+  },
+  "options": {
+    "cmdSkip": [],
+    "eventSkip": [],
+    "autoReconnect": true,
+    "reconnectDelay": 5000,
+    "logLevel": "info"
+  },
+  "features": {
+    "welcomeMessage": true,
+    "leaveMessage": true,
+    "autoReact": false
+  },
+  "dashboard": {
+    "enabled": true,
+    "host": "0.0.0.0",
+    "port": 3000,
+    "username": "nisan",
+    "password": "change-this-password",
+    "displayName": "NISAN EDITZ"
+  },
+  "approvalMode": false,
+  "approvedThreads": []
+}

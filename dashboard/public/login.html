@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#e7ebf0">
+    <title>Dashboard | Sign in</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="/static/img/logo.jpg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="/static/login.css">
+</head>
+
+<body>
+    <div class="bg-circle bg1"></div>
+    <div class="bg-circle bg2"></div>
+    <div class="bg-circle bg3"></div>
+
+    <div class="auth-wrapper">
+        <div class="auth-card" id="authCard">
+
+            <!-- Login Form -->
+            <div class="form-panel login-panel">
+                <div class="logo photo"><img id="botLogo" src="/static/img/logo.jpg" alt="" width="86" height="86"></div>
+                <h1 id="botName">KuRuMi</h1>
+                <p class="subtitle">Sign in to your bot dashboard</p>
+
+                <form id="loginForm" novalidate>
+                    <div class="form-msg" id="loginMsg" role="alert"></div>
+
+                    <div class="input-group">
+                        <div class="electric-glow"></div>
+                        <div class="electric-border"></div>
+                        <input type="text" id="loginUser" name="username" placeholder=" " autocomplete="username" autocapitalize="none" spellcheck="false" required>
+                        <label for="loginUser">Username</label>
+                    </div>
+
+                    <div class="input-group">
+                        <div class="electric-glow"></div>
+                        <div class="electric-border"></div>
+                        <input type="password" id="loginPassword" name="password" placeholder=" "
+                            autocomplete="current-password" required>
+                        <label for="loginPassword">Password</label>
+                        <button type="button" class="password-toggle" data-toggle="loginPassword"
+                            aria-label="Show password"><i data-icon="eye"></i></button>
+                    </div>
+
+                    <div class="options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="remember" checked>
+                            Remember me
+                        </label>
+                        
+                    </div>
+                    <button type="submit" class="main-btn">Login</button>
+                </form>
+
+            </div>
+        </div>
+        <p class="brand-foot" id="brandFoot">KuRuMi V3 &middot; NISAN EDITZ</p>
+    </div>
+
+    <script src="/static/icons.js"></script>
+    <script src="/static/login.js"></script>
+</body>
+
+</html>
