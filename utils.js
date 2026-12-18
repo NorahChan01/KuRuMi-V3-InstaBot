@@ -200,7 +200,7 @@ class MessageAPI {
       const session = global.KuRuMiV3?.client || this.client;
       if (!session) throw new Error('No valid session available');
 
-      const sendPhotoFn = require('kurumi-insta-chat-api/dist/sendmedia/sendPhoto.js');
+      const sendPhotoFn = require('kurumi-ica/dist/sendmedia/sendPhoto.js');
       const threadId = options.threadId || this.threadId;
 
       const result = await sendPhotoFn(session, {
@@ -255,7 +255,7 @@ class MessageAPI {
       const threadId = options.threadId || this.threadId;
 
       if (isVideo) {
-        const sendFileFn = require('kurumi-insta-chat-api/dist/sendmedia/sendFile.js');
+        const sendFileFn = require('kurumi-ica/dist/sendmedia/sendFile.js');
         const result = await sendFileFn(session, {
           fileBuffer,
           mimeType,
